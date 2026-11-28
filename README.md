@@ -54,7 +54,7 @@ An intelligent resource reallocation approach using Q-Learning to improve the ac
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python
+**Programming:** Python, C++, C#
 
 **Machine Learning:** PyTorch, TensorFlow
 
