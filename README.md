@@ -68,7 +68,7 @@ An intelligent resource reallocation approach using Q-Learning to improve the ac
 
 - **Email:** sudabeh.mohamadi@gmail.com
 - **GitHub:** [@SudabehMu](https://github.com/SudabehMu)
-- **Research:** [Google Scholar]([https://scholar.google.com/](https://scholar.google.com/citations?user=E9EWwtcAAAAJ&hl=en))
+- **Research:** [Google Scholar](https://scholar.google.com/citations?user=E9EWwtcAAAAJ&hl=en)
 
 ---
 
