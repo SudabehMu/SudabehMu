@@ -23,20 +23,7 @@ I am particularly interested in applying Reinforcement Learning and Deep Learnin
 - Priority-Aware Resource Management
 - Microservice Orchestration
 - Intelligent Scheduling Algorithms
-- Distributed Systems
 - AI-driven Resource Optimization
-
----
-
-## 📚 Selected Publications
-
-**Priority-Aware Resource Reallocation in Edge Computing Using Reinforcement Learning**
-
-Mohammadi, S., & Akbari, B. (2026).
-
-*Journal of Network and Systems Management.*
-
-[Read the paper (Springer)](https://doi.org/10.1007/s10922-025-09992-3)
 
 ---
 
@@ -60,7 +47,8 @@ An intelligent resource reallocation approach using Q-Learning to improve the ac
 
 - Deep Reinforcement Learning
 - Software Engineering
-- Systems Analysis and Design
+- Algorithm Design
+- Language and Automata Theory
 
 ---
 
@@ -72,7 +60,7 @@ An intelligent resource reallocation approach using Q-Learning to improve the ac
 
 **Reinforcement Learning:** Q-Learning, DQN, Policy Gradient, Actor-Critic
 
-**Tools & Technologies:** Git, GitHub, Gymnasium, Linux, Docker
+**Tools & Technologies:** Git, GitHub, Gymnasium, Docker
 
 ---
 
@@ -80,7 +68,7 @@ An intelligent resource reallocation approach using Q-Learning to improve the ac
 
 - **Email:** sudabeh.mohamadi@gmail.com
 - **GitHub:** [@SudabehMu](https://github.com/SudabehMu)
-- **Research:** [Google Scholar](https://scholar.google.com/)
+- **Research:** [Google Scholar]([https://scholar.google.com/](https://scholar.google.com/citations?user=E9EWwtcAAAAJ&hl=en))
 
 ---
 
